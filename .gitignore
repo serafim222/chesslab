@@ -1,0 +1,8 @@
+node_modules/
+dist/
+public/engine/
+public/licenses/
+tests/*.log
+tests/latest-unit.txt
+chesslab-import.pgn
+.DS_Store
