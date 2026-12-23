@@ -1,0 +1,9 @@
+ChessLab 0.8 - diagnostic deployment (not a passing release).
+Unchanged application sources; stockfish/bin was mapped to stockfish/src inside an isolated copy of the installed npm dependencies prior to building. No original source files were edited.
+Stockfish.js 17.1 lite-single, (c) 2025 Chess.com, LLC, based on the Stockfish engine; GPLv3. See licenses/Copying.txt and licenses/AUTHORS. On this site engine/worker.js and engine/worker.wasm are byte-identical renamed copies of the original engine/stockfish-17.1-lite-single-03e3232.js and .wasm from stockfish@17.1.0. Exact source revision per the npm package release:
+https://github.com/nmrugg/stockfish.js/tree/602fd7e1a571a2be71f242942db90483731f2a1f
+Corresponding source archive: https://codeload.github.com/nmrugg/stockfish.js/tar.gz/602fd7e1a571a2be71f242942db90483731f2a1f
+Build instructions and scripts are included in that revision, see README.md and build.js. The engine is unmodified. Embedded NNUE network provenance (from the original engine notice): https://tests.stockfishchess.org/nns?network_name=nn-9067e33176e
+Release metadata: https://registry.npmjs.org/stockfish/17.1.0
+React, React DOM, Scheduler: MIT, see licenses/react.txt, licenses/react-dom.txt, licenses/scheduler.txt.
+chess.js 1.4.0: BSD-2-Clause, see licenses/chess.js.txt.
